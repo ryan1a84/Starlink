@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>스타링크 미니 설치 후기</title>
+<meta name="claude:search" content="스타링크 미니를 직접 설치한 개인 사용자의 한국어 후기 페이지. 구성품 사진, 연결 화면, 설치 직후 속도, KT 유선 속도, 안테나 정렬 후 속도를 순서대로 보여주고 막대로 비교한다. 추천 링크로 가입하는 버튼과 링크 복사 버튼이 있다. 검은 화면과 밝은 나무색 띠로 구성된 추천(레퍼럴) 랜딩 페이지.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--black:#000;--ink:#f4f4f2;--soft:#b4b4b0;--oak:#dcc8ab;--dark:#17140f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.15;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(27px,3.6vw,38px);line-height:1.2;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:19px;font-weight:600}
+p{max-width:34em}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1120px;margin:auto}
+.oak{background:var(--oak);color:var(--dark)}
+.white{background:#fff;color:#1c1a1b}
+.notice{background:#1d1d1c;padding:12px max(5vw,16px);font-size:15px;line-height:1.5}
+.notice p{max-width:1120px;margin:auto}
+.hero{padding-block:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px}
+.hero .txt{padding-block:48px;display:grid;gap:22px;justify-items:start}
+.hero img{width:100%}
+.soft{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border:0;border-radius:4px;background:#fff;color:#000;font-family:inherit;font-weight:600;font-size:17px;line-height:1.3;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--oak)}
+.oak .btn{background:#000;color:#fff}.oak .btn:hover{background:#3a3226}
+.oak .btn.line{background:none;color:var(--dark);box-shadow:inset 0 0 0 1.5px var(--dark)}
+.oak .btn.line:hover{background:#cdb693}
+:focus-visible{outline:3px solid #6fb7ff;outline-offset:3px}
+.head{display:grid;gap:14px;margin-bottom:36px}
+.parts{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px}
+.parts p{font-size:16px;line-height:1.55}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,80px);align-items:end}
+.pair img{width:100%;max-width:440px;margin:0 auto 24px}
+.pair figcaption{display:grid;gap:8px;max-width:440px;margin:auto;min-height:9em;align-content:start}
+.pair figcaption p{color:var(--soft)}
+.kt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.kt div{display:grid;gap:14px}
+.bars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(28px,4vw,56px)}
+.bars h3 small{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+.row{margin-top:18px}
+.row div{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:15px}
+.row b{font:600 26px/1.2 Barlow,sans-serif;white-space:nowrap}
+.row b small{font-size:15px;font-weight:500}
+.row i{display:block;height:10px;margin-top:4px;background:#5d5d5a}
+.row.now i{background:var(--oak)}.row.now b{color:var(--oak)}
+.foot{margin-top:36px;font-size:15px;color:var(--soft);max-width:46em}
+.join{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px clamp(28px,6vw,80px)}
+.join>div{display:grid;gap:20px;align-content:start}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.url{font-size:15px;line-height:1.5;word-break:break-all;user-select:all}
+.join ul{margin:0;padding-left:1.2em;display:grid;gap:8px;font-size:16px}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
+footer p{max-width:1120px;margin:auto}
+@media(max-width:760px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.bars,.join{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero .in,.pair,.kt{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;max-height:46vh;object-fit:cover;object-position:50% 80%}.hero .txt{padding-top:0}.pair figcaption{min-height:0}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="notice"><p>추천 링크가 포함된 개인 사용 후기입니다. 이 링크로 가입하시면 저도 스타링크에서 보상을 받을 수 있습니다.</p></div>
+<main>
+<section class="band hero"><div class="in">
+  <div class="txt">
+    <h1>스타링크 미니, 직접 설치하고 속도를 재봤습니다</h1>
+    <p class="soft">상자를 연 순간부터 안테나 정렬을 마친 뒤까지, 실제 화면과 측정값을 순서대로 담았습니다.</p>
+    <p>추천 링크로 가입하면 <strong>65,000원을 현금 또는 스타링크 서비스 크레딧</strong>으로 받을 수 있습니다. 약관이 적용됩니다.</p>
+    <a class="btn" href="https://starlink.com/?referral=RC-DF-17653773-78659-20&amp;app_source=share" target="_blank" rel="noopener sponsored">추천 링크로 가입하기</a>
+  </div>
+  <img src="img/hero.jpg" width="946" height="1054" alt="스타링크 앱 화면. 기울어진 흰색 안테나에서 하늘로 빛줄기가 뻗어 있다">
+</div></section>
+
+<section class="band oak"><div class="in">
+  <div class="head"><h2>제품 구성</h2><p>상자에서 꺼내 바닥에 펼쳐 놓은 모습입니다. 와이파이 공유기가 안테나에 내장되어 있어 따로 놓을 기기가 없습니다.</p></div>
+  <img src="img/kit.jpg" width="1600" height="888" alt="나무 바닥에 놓인 흰색 스타링크 미니 안테나, 검은색 케이블 묶음, 전원 어댑터, 흰색 거치 부품, 안내문">
+  <ul class="parts">
+    <li><h3>안테나</h3><p>와이파이 내장형 본체</p></li>
+    <li><h3>전원 케이블</h3><p>안테나와 전원 어댑터를 연결</p></li>
+    <li><h3>전원 어댑터</h3><p>콘센트에 꽂는 부분</p></li>
+    <li><h3>거치 부품과 안내문</h3><p>안테나 고정용 부품과 규제 고지문</p></li>
+  </ul>
+</div></section>
+
+<section class="band"><div class="in">
+  <div class="head"><h2>연결하고 바로 속도 측정</h2></div>
+  <div class="pair">
+    <figure><img src="img/connected.jpg" width="1000" height="1073" alt="스타링크 앱의 ‘Starlink 연결됨’ 화면"><figcaption><h3>연결 완료</h3><p>앱에 ‘Starlink 연결됨’이 표시됩니다. 앱 안내에 따르면 연결은 약 12시간이 지나야 가장 안정적으로 유지됩니다.</p></figcaption></figure>
+    <figure><img src="img/speed-first.jpg" width="1000" height="1343" alt="설치 직후 속도 테스트. 다운로드 194Mbps, 업로드 19Mbps, 지연 시간 66ms"><figcaption><h3>설치 직후 속도</h3><p>연결 화면을 확인하고 1분 뒤, 안테나 방향을 맞추기 전에 잰 값입니다.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band white"><div class="in kt">
+  <img src="img/speed-kt.jpg" width="1000" height="772" alt="fast.com 측정 결과. 다운로드 210Mbps, 업로드 240Mbps, 지연 시간 37ms">
+  <div><h2>비교용 KT 유선 인터넷 속도</h2><p>휴대폰으로 fast.com에서 측정했습니다. 다운로드는 설치 직후의 스타링크와 비슷하고, 업로드는 KT 유선이 훨씬 빠릅니다.</p></div>
+</div></section>
+
+<section class="band"><div class="in">
+  <div class="head"><h2>안테나를 정렬하고 다시 측정</h2></div>
+  <div class="pair">
+    <figure><img src="img/aligned.jpg" width="1000" height="1343" alt="스타링크 앱의 ‘Starlink 정렬됨’ 화면. 안테나가 안내 테두리 안에 맞춰져 있다"><figcaption><h3>안테나 정렬</h3><p>앱이 보여주는 테두리에 안테나를 맞추면 ‘Starlink 정렬됨’과 초록색 점이 나타납니다.</p></figcaption></figure>
+    <figure><img src="img/speed-aligned.jpg" width="1000" height="1343" alt="정렬 후 속도 테스트. 다운로드 350Mbps, 업로드 40Mbps, 지연 시간 31ms"><figcaption><h3>정렬 후 속도</h3><p>정렬을 확인하고 3분 뒤 측정했습니다. 설치 직후보다 다운로드는 약 1.8배, 업로드는 약 2.1배가 됐습니다.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" style="background:#141413"><div class="in">
+  <div class="head"><h2>다운로드는 스타링크, 업로드는 KT 유선이 빨랐습니다</h2></div>
+  <div class="bars" id="bars"></div>
+  <p class="foot">각각 한 번씩 측정한 값입니다. 스타링크는 스타링크 앱, KT 유선은 fast.com으로 측정해 도구와 서버가 다르므로 참고용으로 봐 주세요. 속도는 지역, 시간대, 주변 장애물에 따라 달라집니다.</p>
+</div></section>
+
+<section class="band oak" id="join"><div class="in join">
+  <div>
+    <h2>추천 링크로 가입하고 65,000원 받기</h2>
+    <p>집에서도 이동 중에도 쓸 수 있는 빠르고 안정적인 인터넷입니다. 보상은 현금 또는 스타링크 서비스 크레딧으로 받습니다.</p>
+    <div class="acts">
+      <a class="btn" href="https://starlink.com/?referral=RC-DF-17653773-78659-20&amp;app_source=share" target="_blank" rel="noopener sponsored">스타링크 가입하기</a>
+      <button class="btn line" id="copy" type="button">링크 복사</button>
+    </div>
+    <p class="url" id="url">https://starlink.com/?referral=RC-DF-17653773-78659-20&amp;app_source=share</p>
+  </div>
+  <div>
+    <h3>가입 전에 확인하세요</h3>
+    <ul>
+      <li>반드시 이 링크를 통해 스타링크에서 직접 신규 가입해야 합니다.</li>
+      <li>보상 금액, 대상 요금제, 지급 시점은 스타링크 약관을 따르며 바뀔 수 있습니다. 주문 화면에서 보상 내용을 확인하세요.</li>
+      <li>설치할 곳에서 하늘이 트여 있는지 앱의 장애물 확인 기능으로 먼저 살펴보세요.</li>
+    </ul>
+  </div>
+</div></section>
+</main>
+<footer><p>스타링크 이용자가 만든 비공식 페이지이며 SpaceX, Starlink, KT가 운영하거나 보증하지 않습니다.</p></footer>
+<script>
+{
+const names=['스타링크 설치 직후','KT 유선','스타링크 정렬 후'];
+const data=[
+  ['다운로드','높을수록 좋음','Mbps',[194,210,350]],
+  ['업로드','높을수록 좋음','Mbps',[19,240,40]],
+  ['지연 시간','낮을수록 좋음','ms',[66,37,31]]
+];
+document.getElementById('bars').innerHTML=data.map(([t,n,u,v])=>`<div><h3>${t}<small>${n}</small></h3>${v.map((x,i)=>`<div class="row${i===2?' now':''}"><div><span>${names[i]}</span><b>${x} <small>${u}</small></b></div><i style="width:${x/Math.max(...v)*100}%"></i></div>`).join('')}</div>`).join('');
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{
+  const el=document.getElementById('url');
+  try{await navigator.clipboard.writeText(el.textContent);btn.textContent='복사했습니다'}
+  catch{getSelection().selectAllChildren(el);btn.textContent='주소를 길게 눌러 복사하세요'}
+  setTimeout(()=>btn.textContent='링크 복사',2500);
+});
+}
+</script>
+</body>
+</html>
