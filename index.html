@@ -54,7 +54,7 @@
  ]
 }
 </script>
-<meta name="claude:search" content="스타링크 미니를 직접 설치한 개인 사용자의 한국어 후기 페이지. 구성품 사진, 연결 화면, 설치 직후 속도, KT 유선 속도, 안테나 정렬 후 속도, 눈 오는 날 사진을 순서대로 보여주고 막대로 비교한다. 자주 묻는 질문이 있고, 추천 링크로 가입하는 버튼과 링크 복사 버튼이 있다. 검은 화면과 밝은 나무색 띠로 구성된 추천(레퍼럴) 랜딩 페이지.">
+<meta name="claude:search" content="스타링크 미니를 직접 설치한 개인 사용자의 한국어 후기 페이지. 구성품 사진, 연결 화면, 설치 직후 속도, KT 유선 속도, 안테나 정렬 후 속도, 눈 오는 날 사진과 다음 날 앱 상태를 순서대로 보여주고 막대로 비교한다. 자주 묻는 질문이 있고, 추천 링크로 가입하는 버튼과 링크 복사 버튼이 있다. 검은 화면과 밝은 나무색 띠로 구성된 추천(레퍼럴) 랜딩 페이지.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:dark;--black:#000;--ink:#f4f4f2;--soft:#b4b4b0;--oak:#dcc8ab;--dark:#17140f}
@@ -112,6 +112,7 @@ footer p{max-width:1120px;margin:auto}
 @media(max-width:760px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.bars,.join{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.hero .in,.pair,.kt{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;max-height:46vh;object-fit:cover;object-position:50% 80%}.hero .txt{padding-top:0}.pair figcaption{min-height:0}.btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.tall{width:100%;max-width:440px;margin:auto}
 .by{font-size:15px;color:var(--soft)}
 .qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,6vw,80px)}
 .qa h3{margin-bottom:8px}
@@ -167,6 +168,15 @@ footer p{max-width:1120px;margin:auto}
 <section class="band white"><div class="in">
   <div class="head"><h2>눈 오는 날의 스타링크 미니</h2><p>설치 다음 날인 <time datetime="2026-12-27">12월 27일</time>에 눈이 내렸습니다. 주변은 하얗게 덮였지만, 사진 속 안테나 윗면에는 눈이 쌓이지 않고 물방울만 맺혀 있습니다. 스타링크 미니에는 눈을 녹이는 기능이 있으며, <a href="https://starlink.com/public-files/specification_sheet_mini_ja-JP.pdf" target="_blank" rel="noopener" style="color:inherit">공식 사양서(일본어)</a> 기준으로는 시간당 최대 25mm입니다.</p></div>
   <img src="img/snow.jpg" width="1600" height="816" loading="lazy" alt="눈 덮인 바닥에 설치된 스타링크 미니. 안테나 윗면에는 눈이 쌓이지 않고 물방울만 맺혀 있다">
+</div></section>
+
+<section class="band"><div class="in kt">
+  <img class="tall" src="img/status.jpg" width="1000" height="1660" loading="lazy" alt="눈 온 다음 날 스타링크 앱 상태 화면. 가동률 100.0%, 지연 시간 34ms, 최근 24시간 이벤트 5개, 장애물 노란색 표시, 정렬 초록색 표시, 전원 19W">
+  <div>
+    <h2>눈 온 다음 날 앱에 표시된 가동률 100%, 지연 시간 34ms</h2>
+    <p><time datetime="2026-12-28">12월 28일</time> 낮에 확인한 앱 화면입니다. 안테나 정렬도 초록색으로 유지됐고, 이 순간의 소비 전력은 19W였습니다. 물결 모양으로 표시되는 눈 녹임 설정은 ‘자동’입니다.</p>
+    <p>아쉬운 점도 보입니다. 최근 24시간 동안 이벤트가 5개 기록됐고, 장애물 항목은 노란색입니다. 가동률이 어느 기간의 값인지는 이 화면에 나오지 않습니다. 빨간 점이 하늘이 가려진 방향이라, 안테나를 더 트인 곳으로 옮기면 나아질 여지가 있습니다.</p>
+  </div>
 </div></section>
 
 <section class="band" style="background:#141413"><div class="in">
