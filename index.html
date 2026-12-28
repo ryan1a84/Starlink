@@ -3,8 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>스타링크 미니 설치 후기</title>
-<meta name="claude:search" content="스타링크 미니를 직접 설치한 개인 사용자의 한국어 후기 페이지. 구성품 사진, 연결 화면, 설치 직후 속도, KT 유선 속도, 안테나 정렬 후 속도를 순서대로 보여주고 막대로 비교한다. 추천 링크로 가입하는 버튼과 링크 복사 버튼이 있다. 검은 화면과 밝은 나무색 띠로 구성된 추천(레퍼럴) 랜딩 페이지.">
+<title>스타링크 미니 설치 후기: 실측 속도와 KT 유선 비교</title>
+<meta name="description" content="스타링크 미니를 직접 설치하고 잰 속도 후기입니다. 안테나 정렬 후 다운로드 350Mbps, 업로드 40Mbps, 지연 시간 31ms가 나왔고 KT 유선 인터넷과 비교했습니다. 구성품 사진과 추천 링크 포함.">
+<link rel="canonical" href="https://ryan1a84.github.io/Starlink/">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="스타링크 미니 설치 후기: 실측 속도와 KT 유선 비교">
+<meta property="og:description" content="스타링크 미니를 직접 설치하고 잰 속도 후기입니다. 안테나 정렬 후 다운로드 350Mbps, 업로드 40Mbps, 지연 시간 31ms가 나왔고 KT 유선 인터넷과 비교했습니다. 구성품 사진과 추천 링크 포함.">
+<meta property="og:url" content="https://ryan1a84.github.io/Starlink/">
+<meta property="og:image" content="https://ryan1a84.github.io/Starlink/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="스타링크 미니 안테나, 전원 케이블, 전원 어댑터, 거치 부품">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-27T01:10:32+09:00">
+<meta property="article:modified_time" content="2026-12-28T12:50:00+09:00">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "스타링크 미니 설치 후기: 실측 속도와 KT 유선 비교",
+ "description": "스타링크 미니를 직접 설치하고 잰 속도 후기입니다. 안테나 정렬 후 다운로드 350Mbps, 업로드 40Mbps, 지연 시간 31ms가 나왔고 KT 유선 인터넷과 비교했습니다. 구성품 사진과 추천 링크 포함.",
+ "inLanguage": "ko-KR",
+ "url": "https://ryan1a84.github.io/Starlink/",
+ "mainEntityOfPage": "https://ryan1a84.github.io/Starlink/",
+ "datePublished": "2026-12-27T01:10:32+09:00",
+ "dateModified": "2026-12-28T12:50:00+09:00",
+ "author": {
+  "@type": "Person",
+  "name": "ryan1a84",
+  "url": "https://github.com/ryan1a84"
+ },
+ "image": [
+  "https://ryan1a84.github.io/Starlink/img/og.jpg",
+  "https://ryan1a84.github.io/Starlink/img/kit.jpg",
+  "https://ryan1a84.github.io/Starlink/img/speed-aligned.jpg",
+  "https://ryan1a84.github.io/Starlink/img/snow.jpg"
+ ],
+ "about": [
+  {
+   "@type": "Product",
+   "name": "Starlink Mini",
+   "alternateName": "스타링크 미니",
+   "brand": {
+    "@type": "Brand",
+    "name": "Starlink"
+   }
+  }
+ ]
+}
+</script>
+<meta name="claude:search" content="스타링크 미니를 직접 설치한 개인 사용자의 한국어 후기 페이지. 구성품 사진, 연결 화면, 설치 직후 속도, KT 유선 속도, 안테나 정렬 후 속도, 눈 오는 날 사진과 다음 날 앱 상태를 순서대로 보여주고 막대로 비교한다. 자주 묻는 질문이 있고, 추천 링크로 가입하는 버튼과 링크 복사 버튼이 있다. 검은 화면과 밝은 나무색 띠로 구성된 추천(레퍼럴) 랜딩 페이지.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:dark;--black:#000;--ink:#f4f4f2;--soft:#b4b4b0;--oak:#dcc8ab;--dark:#17140f}
@@ -62,6 +112,11 @@ footer p{max-width:1120px;margin:auto}
 @media(max-width:760px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.bars,.join{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.hero .in,.pair,.kt{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;max-height:46vh;object-fit:cover;object-position:50% 80%}.hero .txt{padding-top:0}.pair figcaption{min-height:0}.btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.tall{width:100%;max-width:440px;margin:auto}
+.by{font-size:15px;color:var(--soft)}
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,6vw,80px)}
+.qa h3{margin-bottom:8px}
+@media(max-width:760px){.qa{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -69,17 +124,18 @@ footer p{max-width:1120px;margin:auto}
 <main>
 <section class="band hero"><div class="in">
   <div class="txt">
-    <h1>스타링크 미니, 직접 설치하고 속도를 재봤습니다</h1>
-    <p class="soft">상자를 연 순간부터 안테나 정렬을 마친 뒤까지, 실제 화면과 측정값을 순서대로 담았습니다.</p>
+    <h1>스타링크 미니 설치 후기, 직접 잰 속도와 KT 유선 비교</h1>
+    <p>스타링크 미니를 직접 설치해 보니 안테나 정렬 후 다운로드 350Mbps, 업로드 40Mbps, 지연 시간 31ms가 나왔습니다. 제품 구성부터 정렬 후 측정까지 실제 화면을 순서대로 담았습니다.</p>
+    <p class="by"><a href="https://github.com/ryan1a84" rel="author" style="color:inherit">ryan1a84</a> · 측정 <time datetime="2026-12-26">2026년 12월 26일</time> · 수정 <time datetime="2026-12-28">2026년 12월 28일</time></p>
     <p>추천 링크로 가입하면 <strong>65,000원을 현금 또는 스타링크 서비스 크레딧</strong>으로 받을 수 있습니다. 약관이 적용됩니다.</p>
     <a class="btn" href="https://starlink.com/?referral=RC-DF-17653773-78659-20&amp;app_source=share" target="_blank" rel="noopener sponsored">추천 링크로 가입하기</a>
   </div>
-  <img src="img/hero.jpg" width="946" height="1054" alt="스타링크 앱 화면. 기울어진 흰색 안테나에서 하늘로 빛줄기가 뻗어 있다">
+  <img src="img/hero.jpg" fetchpriority="high" width="946" height="1054" alt="스타링크 앱 화면. 기울어진 흰색 안테나에서 하늘로 빛줄기가 뻗어 있다">
 </div></section>
 
 <section class="band oak"><div class="in">
-  <div class="head"><h2>제품 구성</h2><p>상자에서 꺼내 바닥에 펼쳐 놓은 모습입니다. 와이파이 공유기가 안테나에 내장되어 있어 따로 놓을 기기가 없습니다.</p></div>
-  <img src="img/kit.jpg" width="1600" height="888" alt="나무 바닥에 놓인 흰색 스타링크 미니 안테나, 검은색 케이블 묶음, 전원 어댑터, 흰색 거치 부품, 안내문">
+  <div class="head"><h2>스타링크 미니 구성품</h2><p>상자에서 꺼내 바닥에 펼쳐 놓은 모습입니다. 와이파이 공유기가 안테나에 내장되어 있어 따로 놓을 기기가 없습니다.</p></div>
+  <img src="img/kit.jpg" width="1600" height="887" loading="lazy" alt="나무 바닥에 놓인 흰색 스타링크 미니 안테나, 검은색 케이블 묶음, 전원 어댑터, 흰색 거치 부품, 안내문">
   <ul class="parts">
     <li><h3>안테나</h3><p>와이파이 내장형 본체</p></li>
     <li><h3>전원 케이블</h3><p>안테나와 전원 어댑터를 연결</p></li>
@@ -89,30 +145,70 @@ footer p{max-width:1120px;margin:auto}
 </div></section>
 
 <section class="band"><div class="in">
-  <div class="head"><h2>연결하고 바로 속도 측정</h2></div>
+  <div class="head"><h2>설치 직후 스타링크 속도는 다운로드 194Mbps</h2></div>
   <div class="pair">
-    <figure><img src="img/connected.jpg" width="1000" height="1073" alt="스타링크 앱의 ‘Starlink 연결됨’ 화면"><figcaption><h3>연결 완료</h3><p>앱에 ‘Starlink 연결됨’이 표시됩니다. 앱 안내에 따르면 연결은 약 12시간이 지나야 가장 안정적으로 유지됩니다.</p></figcaption></figure>
-    <figure><img src="img/speed-first.jpg" width="1000" height="1343" alt="설치 직후 속도 테스트. 다운로드 194Mbps, 업로드 19Mbps, 지연 시간 66ms"><figcaption><h3>설치 직후 속도</h3><p>연결 화면을 확인하고 1분 뒤, 안테나 방향을 맞추기 전에 잰 값입니다.</p></figcaption></figure>
+    <figure><img src="img/connected.jpg" width="1000" height="1072" loading="lazy" alt="스타링크 앱의 ‘Starlink 연결됨’ 화면"><figcaption><h3>연결 완료</h3><p>앱에 ‘Starlink 연결됨’이 표시됩니다. 앱 안내에 따르면 연결은 약 12시간이 지나야 가장 안정적으로 유지됩니다.</p></figcaption></figure>
+    <figure><img src="img/speed-first.jpg" width="1000" height="1344" loading="lazy" alt="스타링크 미니 설치 직후 속도 테스트. 다운로드 194Mbps, 업로드 19Mbps, 지연 시간 66ms"><figcaption><h3>설치 직후 속도</h3><p>연결 화면을 확인하고 1분 뒤, 안테나 방향을 맞추기 전에 잰 값입니다.</p></figcaption></figure>
   </div>
 </div></section>
 
 <section class="band white"><div class="in kt">
-  <img src="img/speed-kt.jpg" width="1000" height="772" alt="fast.com 측정 결과. 다운로드 210Mbps, 업로드 240Mbps, 지연 시간 37ms">
-  <div><h2>비교용 KT 유선 인터넷 속도</h2><p>휴대폰으로 fast.com에서 측정했습니다. 다운로드는 설치 직후의 스타링크와 비슷하고, 업로드는 KT 유선이 훨씬 빠릅니다.</p></div>
+  <img src="img/speed-kt.jpg" width="1000" height="771" loading="lazy" alt="KT 유선 인터넷 fast.com 측정 결과. 다운로드 210Mbps, 업로드 240Mbps, 지연 시간 37ms">
+  <div><h2>비교용 KT 유선 인터넷은 다운로드 210Mbps, 업로드 240Mbps</h2><p>휴대폰으로 fast.com에서 측정했습니다. 다운로드는 설치 직후의 스타링크와 비슷하고, 업로드는 KT 유선이 훨씬 빠릅니다.</p></div>
 </div></section>
 
 <section class="band"><div class="in">
-  <div class="head"><h2>안테나를 정렬하고 다시 측정</h2></div>
+  <div class="head"><h2>안테나 정렬 후 속도는 다운로드 350Mbps</h2></div>
   <div class="pair">
-    <figure><img src="img/aligned.jpg" width="1000" height="1343" alt="스타링크 앱의 ‘Starlink 정렬됨’ 화면. 안테나가 안내 테두리 안에 맞춰져 있다"><figcaption><h3>안테나 정렬</h3><p>앱이 보여주는 테두리에 안테나를 맞추면 ‘Starlink 정렬됨’과 초록색 점이 나타납니다.</p></figcaption></figure>
-    <figure><img src="img/speed-aligned.jpg" width="1000" height="1343" alt="정렬 후 속도 테스트. 다운로드 350Mbps, 업로드 40Mbps, 지연 시간 31ms"><figcaption><h3>정렬 후 속도</h3><p>정렬을 확인하고 3분 뒤 측정했습니다. 설치 직후보다 다운로드는 약 1.8배, 업로드는 약 2.1배가 됐습니다.</p></figcaption></figure>
+    <figure><img src="img/aligned.jpg" width="1000" height="1344" loading="lazy" alt="스타링크 앱의 ‘Starlink 정렬됨’ 화면. 안테나가 안내 테두리 안에 맞춰져 있다"><figcaption><h3>안테나 정렬</h3><p>앱이 보여주는 테두리에 안테나를 맞추면 ‘Starlink 정렬됨’과 초록색 점이 나타납니다.</p></figcaption></figure>
+    <figure><img src="img/speed-aligned.jpg" width="1000" height="1344" loading="lazy" alt="스타링크 미니 안테나 정렬 후 속도 테스트. 다운로드 350Mbps, 업로드 40Mbps, 지연 시간 31ms"><figcaption><h3>정렬 후 속도</h3><p>정렬을 확인하고 3분 뒤 측정했습니다. 설치 직후보다 다운로드는 약 1.8배, 업로드는 약 2.1배가 됐습니다.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band white"><div class="in">
+  <div class="head"><h2>눈 오는 날의 스타링크 미니</h2><p>설치 다음 날인 <time datetime="2026-12-27">12월 27일</time>에 눈이 내렸습니다. 주변은 하얗게 덮였지만, 사진 속 안테나 윗면에는 눈이 쌓이지 않고 물방울만 맺혀 있습니다. 스타링크 미니에는 눈을 녹이는 기능이 있으며, <a href="https://starlink.com/public-files/specification_sheet_mini_ja-JP.pdf" target="_blank" rel="noopener" style="color:inherit">공식 사양서(일본어)</a> 기준으로는 시간당 최대 25mm입니다.</p></div>
+  <img src="img/snow.jpg" width="1600" height="816" loading="lazy" alt="눈 덮인 바닥에 설치된 스타링크 미니. 안테나 윗면에는 눈이 쌓이지 않고 물방울만 맺혀 있다">
+</div></section>
+
+<section class="band"><div class="in kt">
+  <img class="tall" src="img/status.jpg" width="1000" height="1660" loading="lazy" alt="눈 온 다음 날 스타링크 앱 상태 화면. 가동률 100.0%, 지연 시간 34ms, 최근 24시간 이벤트 5개, 장애물 노란색 표시, 정렬 초록색 표시, 전원 19W">
+  <div>
+    <h2>눈 온 다음 날 앱에 표시된 가동률 100%, 지연 시간 34ms</h2>
+    <p><time datetime="2026-12-28">12월 28일</time> 낮에 확인한 앱 화면입니다. 안테나 정렬도 초록색으로 유지됐고, 이 순간의 소비 전력은 19W였습니다. 물결 모양으로 표시되는 눈 녹임 설정은 ‘자동’입니다.</p>
+    <p>아쉬운 점도 보입니다. 최근 24시간 동안 이벤트가 5개 기록됐고, 장애물 항목은 노란색입니다. 가동률이 어느 기간의 값인지는 이 화면에 나오지 않습니다. 빨간 점이 하늘이 가려진 방향이라, 안테나를 더 트인 곳으로 옮기면 나아질 여지가 있습니다.</p>
   </div>
 </div></section>
 
 <section class="band" style="background:#141413"><div class="in">
-  <div class="head"><h2>다운로드는 스타링크, 업로드는 KT 유선이 빨랐습니다</h2></div>
-  <div class="bars" id="bars"></div>
+  <div class="head"><h2>스타링크와 KT 유선 속도 비교: 다운로드는 스타링크, 업로드는 KT</h2></div>
+  <div class="bars">
+    <div><h3>다운로드<small>높을수록 좋음</small></h3>
+      <div class="row"><div><span>스타링크 설치 직후</span> <b>194 <small>Mbps</small></b></div><i style="width:55.4%"></i></div>
+      <div class="row"><div><span>KT 유선</span> <b>210 <small>Mbps</small></b></div><i style="width:60.0%"></i></div>
+      <div class="row now"><div><span>스타링크 정렬 후</span> <b>350 <small>Mbps</small></b></div><i style="width:100.0%"></i></div>
+    </div>
+    <div><h3>업로드<small>높을수록 좋음</small></h3>
+      <div class="row"><div><span>스타링크 설치 직후</span> <b>19 <small>Mbps</small></b></div><i style="width:7.9%"></i></div>
+      <div class="row"><div><span>KT 유선</span> <b>240 <small>Mbps</small></b></div><i style="width:100.0%"></i></div>
+      <div class="row now"><div><span>스타링크 정렬 후</span> <b>40 <small>Mbps</small></b></div><i style="width:16.7%"></i></div>
+    </div>
+    <div><h3>지연 시간<small>낮을수록 좋음</small></h3>
+      <div class="row"><div><span>스타링크 설치 직후</span> <b>66 <small>ms</small></b></div><i style="width:100.0%"></i></div>
+      <div class="row"><div><span>KT 유선</span> <b>37 <small>ms</small></b></div><i style="width:56.1%"></i></div>
+      <div class="row now"><div><span>스타링크 정렬 후</span> <b>31 <small>ms</small></b></div><i style="width:47.0%"></i></div>
+    </div>
+  </div>
   <p class="foot">각각 한 번씩 측정한 값입니다. 스타링크는 스타링크 앱, KT 유선은 fast.com으로 측정해 도구와 서버가 다르므로 참고용으로 봐 주세요. 속도는 지역, 시간대, 주변 장애물에 따라 달라집니다.</p>
+</div></section>
+
+<section class="band"><div class="in">
+  <div class="head"><h2>스타링크 미니 자주 묻는 질문</h2></div>
+  <div class="qa">
+    <div><h3>스타링크가 KT 유선 인터넷보다 빠른가요?</h3><p>제 측정에서는 정렬 후 다운로드가 스타링크 350Mbps, KT 유선 210Mbps로 스타링크가 빨랐습니다. 업로드는 KT 유선이 240Mbps로 스타링크 40Mbps의 6배였습니다. 큰 파일을 자주 올린다면 유선이 유리합니다.</p></div>
+    <div><h3>안테나 정렬을 꼭 해야 하나요?</h3><p>하는 편이 좋습니다. 정렬 전에도 연결은 됐지만, 정렬 후 측정에서 지연 시간이 66ms에서 31ms로 줄었습니다. 다만 설치 후 시간이 지나며 연결이 안정된 영향도 있을 수 있습니다.</p></div>
+    <div><h3>공유기를 따로 사야 하나요?</h3><p>아니요. 스타링크 미니는 본체에서 바로 와이파이가 나오므로 전원만 연결하고 휴대폰 앱으로 설정하면 됩니다.</p></div>
+    <div><h3>추천 링크로 가입하면 무엇을 받나요?</h3><p>신규 가입자는 65,000원을 현금 또는 스타링크 서비스 크레딧으로 받을 수 있습니다. 스타링크 약관이 적용됩니다.</p></div>
+  </div>
 </div></section>
 
 <section class="band oak" id="join"><div class="in join">
@@ -138,13 +234,6 @@ footer p{max-width:1120px;margin:auto}
 <footer><p>스타링크 이용자가 만든 비공식 페이지이며 SpaceX, Starlink, KT가 운영하거나 보증하지 않습니다.</p></footer>
 <script>
 {
-const names=['스타링크 설치 직후','KT 유선','스타링크 정렬 후'];
-const data=[
-  ['다운로드','높을수록 좋음','Mbps',[194,210,350]],
-  ['업로드','높을수록 좋음','Mbps',[19,240,40]],
-  ['지연 시간','낮을수록 좋음','ms',[66,37,31]]
-];
-document.getElementById('bars').innerHTML=data.map(([t,n,u,v])=>`<div><h3>${t}<small>${n}</small></h3>${v.map((x,i)=>`<div class="row${i===2?' now':''}"><div><span>${names[i]}</span><b>${x} <small>${u}</small></b></div><i style="width:${x/Math.max(...v)*100}%"></i></div>`).join('')}</div>`).join('');
 const btn=document.getElementById('copy');
 btn.addEventListener('click',async()=>{
   const el=document.getElementById('url');
